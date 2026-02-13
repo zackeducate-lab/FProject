@@ -95,7 +95,7 @@ body{
 }
 .hero-container .btn{
       display: inline-block;
-      background: rgba(255, 255, 255, 0.2);
+      background-color: red;
       padding: 1.5rem 1.9rem ;
       border-radius: 50px;
       border:1px solid white;
